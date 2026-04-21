@@ -50,7 +50,6 @@ The application uses a **mock backend (JSON Server)** to simulate API requests a
 ## 📂 Project Setup
 
 1️⃣ Clone the Repository
-```bash
 git clone https://github.com/Bhanusrimanepalli/Vehicle_Rental.git
 
 2️⃣ Install Dependencies
