@@ -1,16 +1,65 @@
-# React + Vite
+# 🚗 Vehicle Rental Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Project Description
 
-Currently, two official plugins are available:
+The **Vehicle Rental Application** is a React.js-based web platform that allows users to browse, filter, and book vehicles easily. Users can view vehicle details, request callbacks, chat via WhatsApp, and book vehicles by selecting preferred dates.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application uses a **mock backend (JSON Server)** to simulate API requests and manage dynamic data such as vehicles and bookings.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+### 🏠 Home Page
+- Display all available vehicles
+- Filter vehicles by Type and Category
+- Responsive and clean UI
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🚘 Vehicle Details Page
+- View full vehicle information
+- Navigate from featured vehicles
+
+### 📞 Callback Feature
+- Users can request a callback by entering their phone number
+- Request is sent to the vehicle owner
+
+### 💬 WhatsApp Integration
+- Directly chat with vehicle owner via WhatsApp button
+
+### 📅 Booking Feature
+- Select booking date using calendar
+- Send booking request to owner
+- Show confirmation popup after booking
+
+### 📊 Booking Dashboard
+- View all booking records
+- Shows booking status (confirmed / pending)
+
+---
+
+## ⚙️ Tech Stack
+
+- React.js
+- Tailwind CSS
+- Axios
+- React Router DOM
+- JSON Server (Mock API)
+
+---
+
+## 📂 Project Setup
+
+1️⃣ Clone the Repository
+```bash
+git clone https://github.com/Bhanusrimanepalli/Vehicle_Rental.git
+
+2️⃣ Install Dependencies
+npm install
+
+3️⃣ Run JSON Server (Mock API)
+npx json-server --watch data.json --port 3001
+
+4️⃣ Run the Application
+npm run dev
+
+5️⃣ Open the url in Browser
